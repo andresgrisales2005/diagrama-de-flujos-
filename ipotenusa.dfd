@@ -1,0 +1,37 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+99
+'un diagtra ma de flujo para calcular la altura en un trinagulo rectangulo a partir de sus catetos'
+5
+1
+1
+a
+5
+1
+1
+b
+5
+1
+1
+c
+6
+2
+1
+c
+22
+-b+(b^(2)-4ac^(1/2)2a)
+1
+d
+22
+-b-(b^(2)-4ac^(1/2)2a)
+4
+1
+41
+'la altura del triangulo rectangulo es',d
+1
